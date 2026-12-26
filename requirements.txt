@@ -1,0 +1,12 @@
+# pu_patch.py, pu_tables.py and most of tools/data_tables need only Python itself
+# Tracks, missions and road tracing
+numpy
+scipy
+matplotlib
+pillow
+scikit-image
+networkx
+# Rebuilding the paper (also needs pandoc, LibreOffice and poppler)
+python-docx
+# Tests
+pytest

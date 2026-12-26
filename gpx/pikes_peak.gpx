@@ -1,0 +1,1288 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" creator="mapstogpx.com" version="1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd">
+  <metadata>
+    <link href="http://www.mapstogpx.com">
+      <text>Sverrir Sigmundarson</text>
+    </link>
+    <!--desc>Powered by Google, ©2026 Google</desc-->
+    <!--copyright author="Google Inc">
+    	<year>2026</year>
+    	<license>https://developers.google.com/maps/terms</license>
+    </copyright-->
+    <!--url>https://www.google.co.uk/maps/dir/38.8733053,-105.0734992/38.8619476,-105.0675186/@38.8699087,-105.0789465,14.75z/data=!4m5!4m4!1m0!1m1!4e1!3e0?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw==&hl=en</url-->
+    <time>2026-11-03T23:43:00Z</time>
+  </metadata>
+  <wpt lat="38.8733053" lon="-105.0734992">
+    <name>Woodland Park</name>
+    <desc>13 Pikes Peak Hwy, Woodland Park, CO 80863</desc>
+  </wpt>
+  <wpt lat="38.8619476" lon="-105.0675186">
+    <name>38.8619476</name>
+  </wpt>
+<trk>
+  <name>Woodland Park to 38.8619476</name>
+  <number>1</number>
+  <trkseg>
+  <trkpt lat="38.8733041" lon="-105.0734995">
+    <name>TP001</name>
+  </trkpt>
+  <trkpt lat="38.87325" lon="-105.07314">
+    <name>TP002</name>
+  </trkpt>
+  <trkpt lat="38.87314" lon="-105.07251">
+    <name>TP003</name>
+  </trkpt>
+  <trkpt lat="38.87312" lon="-105.07237">
+    <name>TP004</name>
+  </trkpt>
+  <trkpt lat="38.8731" lon="-105.07225">
+    <name>TP005</name>
+  </trkpt>
+  <trkpt lat="38.87304" lon="-105.07212">
+    <name>TP006</name>
+  </trkpt>
+  <trkpt lat="38.87298" lon="-105.07203">
+    <name>TP007</name>
+  </trkpt>
+  <trkpt lat="38.87284" lon="-105.07182">
+    <name>TP008</name>
+  </trkpt>
+  <trkpt lat="38.87269" lon="-105.07164">
+    <name>TP009</name>
+  </trkpt>
+  <trkpt lat="38.87263" lon="-105.07157">
+    <name>TP010</name>
+  </trkpt>
+  <trkpt lat="38.87257" lon="-105.07151">
+    <name>TP011</name>
+  </trkpt>
+  <trkpt lat="38.87251" lon="-105.0714">
+    <name>TP012</name>
+  </trkpt>
+  <trkpt lat="38.87248" lon="-105.07137">
+    <name>TP013</name>
+  </trkpt>
+  <trkpt lat="38.87243" lon="-105.07126">
+    <name>TP014</name>
+  </trkpt>
+  <trkpt lat="38.87239" lon="-105.07116">
+    <name>TP015</name>
+  </trkpt>
+  <trkpt lat="38.87236" lon="-105.07106">
+    <name>TP016</name>
+  </trkpt>
+  <trkpt lat="38.87234" lon="-105.07097">
+    <name>TP017</name>
+  </trkpt>
+  <trkpt lat="38.87233" lon="-105.07087">
+    <name>TP018</name>
+  </trkpt>
+  <trkpt lat="38.87233" lon="-105.0708">
+    <name>TP019</name>
+  </trkpt>
+  <trkpt lat="38.87234" lon="-105.07077">
+    <name>TP020</name>
+  </trkpt>
+  <trkpt lat="38.87235" lon="-105.07071">
+    <name>TP021</name>
+  </trkpt>
+  <trkpt lat="38.87238" lon="-105.07063">
+    <name>TP022</name>
+  </trkpt>
+  <trkpt lat="38.87243" lon="-105.07055">
+    <name>TP023</name>
+  </trkpt>
+  <trkpt lat="38.87248" lon="-105.07049">
+    <name>TP024</name>
+  </trkpt>
+  <trkpt lat="38.87254" lon="-105.07045">
+    <name>TP025</name>
+  </trkpt>
+  <trkpt lat="38.87256" lon="-105.07043">
+    <name>TP026</name>
+  </trkpt>
+  <trkpt lat="38.87262" lon="-105.07041">
+    <name>TP027</name>
+  </trkpt>
+  <trkpt lat="38.87267" lon="-105.07038">
+    <name>TP028</name>
+  </trkpt>
+  <trkpt lat="38.87273" lon="-105.07035">
+    <name>TP029</name>
+  </trkpt>
+  <trkpt lat="38.8728" lon="-105.07032">
+    <name>TP030</name>
+  </trkpt>
+  <trkpt lat="38.87305" lon="-105.07025">
+    <name>TP031</name>
+  </trkpt>
+  <trkpt lat="38.87326" lon="-105.07019">
+    <name>TP032</name>
+  </trkpt>
+  <trkpt lat="38.87331" lon="-105.07018">
+    <name>TP033</name>
+  </trkpt>
+  <trkpt lat="38.87361" lon="-105.07014">
+    <name>TP034</name>
+  </trkpt>
+  <trkpt lat="38.87379" lon="-105.07014">
+    <name>TP035</name>
+  </trkpt>
+  <trkpt lat="38.87385" lon="-105.07014">
+    <name>TP036</name>
+  </trkpt>
+  <trkpt lat="38.87406" lon="-105.07012">
+    <name>TP037</name>
+  </trkpt>
+  <trkpt lat="38.87417" lon="-105.07009">
+    <name>TP038</name>
+  </trkpt>
+  <trkpt lat="38.87425" lon="-105.07005">
+    <name>TP039</name>
+  </trkpt>
+  <trkpt lat="38.87441" lon="-105.06995">
+    <name>TP040</name>
+  </trkpt>
+  <trkpt lat="38.87455" lon="-105.06983">
+    <name>TP041</name>
+  </trkpt>
+  <trkpt lat="38.87462" lon="-105.06976">
+    <name>TP042</name>
+  </trkpt>
+  <trkpt lat="38.87465" lon="-105.06973">
+    <name>TP043</name>
+  </trkpt>
+  <trkpt lat="38.87476" lon="-105.06961">
+    <name>TP044</name>
+  </trkpt>
+  <trkpt lat="38.87481" lon="-105.06954">
+    <name>TP045</name>
+  </trkpt>
+  <trkpt lat="38.87489" lon="-105.06945">
+    <name>TP046</name>
+  </trkpt>
+  <trkpt lat="38.87501" lon="-105.06929">
+    <name>TP047</name>
+  </trkpt>
+  <trkpt lat="38.87519" lon="-105.06906">
+    <name>TP048</name>
+  </trkpt>
+  <trkpt lat="38.87534" lon="-105.06878">
+    <name>TP049</name>
+  </trkpt>
+  <trkpt lat="38.87535" lon="-105.06875">
+    <name>TP050</name>
+  </trkpt>
+  <trkpt lat="38.87542" lon="-105.0686">
+    <name>TP051</name>
+  </trkpt>
+  <trkpt lat="38.87544" lon="-105.06855">
+    <name>TP052</name>
+  </trkpt>
+  <trkpt lat="38.87548" lon="-105.06846">
+    <name>TP053</name>
+  </trkpt>
+  <trkpt lat="38.87553" lon="-105.06832">
+    <name>TP054</name>
+  </trkpt>
+  <trkpt lat="38.8756" lon="-105.0681">
+    <name>TP055</name>
+  </trkpt>
+  <trkpt lat="38.87564" lon="-105.0679">
+    <name>TP056</name>
+  </trkpt>
+  <trkpt lat="38.87567" lon="-105.06768">
+    <name>TP057</name>
+  </trkpt>
+  <trkpt lat="38.87568" lon="-105.06762">
+    <name>TP058</name>
+  </trkpt>
+  <trkpt lat="38.87569" lon="-105.06741">
+    <name>TP059</name>
+  </trkpt>
+  <trkpt lat="38.87569" lon="-105.06722">
+    <name>TP060</name>
+  </trkpt>
+  <trkpt lat="38.8757" lon="-105.06697">
+    <name>TP061</name>
+  </trkpt>
+  <trkpt lat="38.87568" lon="-105.06673">
+    <name>TP062</name>
+  </trkpt>
+  <trkpt lat="38.87567" lon="-105.06658">
+    <name>TP063</name>
+  </trkpt>
+  <trkpt lat="38.87565" lon="-105.06641">
+    <name>TP064</name>
+  </trkpt>
+  <trkpt lat="38.8756" lon="-105.06622">
+    <name>TP065</name>
+  </trkpt>
+  <trkpt lat="38.87557" lon="-105.06609">
+    <name>TP066</name>
+  </trkpt>
+  <trkpt lat="38.87556" lon="-105.06607">
+    <name>TP067</name>
+  </trkpt>
+  <trkpt lat="38.87551" lon="-105.06593">
+    <name>TP068</name>
+  </trkpt>
+  <trkpt lat="38.87549" lon="-105.06588">
+    <name>TP069</name>
+  </trkpt>
+  <trkpt lat="38.8754" lon="-105.06567">
+    <name>TP070</name>
+  </trkpt>
+  <trkpt lat="38.87535" lon="-105.06554">
+    <name>TP071</name>
+  </trkpt>
+  <trkpt lat="38.87532" lon="-105.0655">
+    <name>TP072</name>
+  </trkpt>
+  <trkpt lat="38.87528" lon="-105.06547">
+    <name>TP073</name>
+  </trkpt>
+  <trkpt lat="38.87525" lon="-105.06545">
+    <name>TP074</name>
+  </trkpt>
+  <trkpt lat="38.87521" lon="-105.06544">
+    <name>TP075</name>
+  </trkpt>
+  <trkpt lat="38.87516" lon="-105.06545">
+    <name>TP076</name>
+  </trkpt>
+  <trkpt lat="38.87514" lon="-105.06546">
+    <name>TP077</name>
+  </trkpt>
+  <trkpt lat="38.87512" lon="-105.06548">
+    <name>TP078</name>
+  </trkpt>
+  <trkpt lat="38.87512" lon="-105.0655">
+    <name>TP079</name>
+  </trkpt>
+  <trkpt lat="38.87512" lon="-105.06556">
+    <name>TP080</name>
+  </trkpt>
+  <trkpt lat="38.87513" lon="-105.06562">
+    <name>TP081</name>
+  </trkpt>
+  <trkpt lat="38.87519" lon="-105.06578">
+    <name>TP082</name>
+  </trkpt>
+  <trkpt lat="38.87522" lon="-105.06589">
+    <name>TP083</name>
+  </trkpt>
+  <trkpt lat="38.87524" lon="-105.066">
+    <name>TP084</name>
+  </trkpt>
+  <trkpt lat="38.87525" lon="-105.06612">
+    <name>TP085</name>
+  </trkpt>
+  <trkpt lat="38.87525" lon="-105.06614">
+    <name>TP086</name>
+  </trkpt>
+  <trkpt lat="38.87525" lon="-105.06628">
+    <name>TP087</name>
+  </trkpt>
+  <trkpt lat="38.87523" lon="-105.06647">
+    <name>TP088</name>
+  </trkpt>
+  <trkpt lat="38.87521" lon="-105.06658">
+    <name>TP089</name>
+  </trkpt>
+  <trkpt lat="38.87519" lon="-105.06672">
+    <name>TP090</name>
+  </trkpt>
+  <trkpt lat="38.87516" lon="-105.06686">
+    <name>TP091</name>
+  </trkpt>
+  <trkpt lat="38.87512" lon="-105.067">
+    <name>TP092</name>
+  </trkpt>
+  <trkpt lat="38.87507" lon="-105.06712">
+    <name>TP093</name>
+  </trkpt>
+  <trkpt lat="38.875" lon="-105.06726">
+    <name>TP094</name>
+  </trkpt>
+  <trkpt lat="38.87493" lon="-105.06738">
+    <name>TP095</name>
+  </trkpt>
+  <trkpt lat="38.87491" lon="-105.0674">
+    <name>TP096</name>
+  </trkpt>
+  <trkpt lat="38.8748" lon="-105.06758">
+    <name>TP097</name>
+  </trkpt>
+  <trkpt lat="38.87479" lon="-105.06759">
+    <name>TP098</name>
+  </trkpt>
+  <trkpt lat="38.87472" lon="-105.0677">
+    <name>TP099</name>
+  </trkpt>
+  <trkpt lat="38.87468" lon="-105.06776">
+    <name>TP100</name>
+  </trkpt>
+  <trkpt lat="38.87465" lon="-105.06781">
+    <name>TP101</name>
+  </trkpt>
+  <trkpt lat="38.8746" lon="-105.06789">
+    <name>TP102</name>
+  </trkpt>
+  <trkpt lat="38.87453" lon="-105.06797">
+    <name>TP103</name>
+  </trkpt>
+  <trkpt lat="38.87448" lon="-105.06801">
+    <name>TP104</name>
+  </trkpt>
+  <trkpt lat="38.87447" lon="-105.06802">
+    <name>TP105</name>
+  </trkpt>
+  <trkpt lat="38.87444" lon="-105.06804">
+    <name>TP106</name>
+  </trkpt>
+  <trkpt lat="38.87441" lon="-105.06805">
+    <name>TP107</name>
+  </trkpt>
+  <trkpt lat="38.87439" lon="-105.06806">
+    <name>TP108</name>
+  </trkpt>
+  <trkpt lat="38.87436" lon="-105.06807">
+    <name>TP109</name>
+  </trkpt>
+  <trkpt lat="38.8743" lon="-105.06807">
+    <name>TP110</name>
+  </trkpt>
+  <trkpt lat="38.87423" lon="-105.06806">
+    <name>TP111</name>
+  </trkpt>
+  <trkpt lat="38.87406" lon="-105.06803">
+    <name>TP112</name>
+  </trkpt>
+  <trkpt lat="38.87383" lon="-105.06799">
+    <name>TP113</name>
+  </trkpt>
+  <trkpt lat="38.87352" lon="-105.06795">
+    <name>TP114</name>
+  </trkpt>
+  <trkpt lat="38.87316" lon="-105.06789">
+    <name>TP115</name>
+  </trkpt>
+  <trkpt lat="38.87292" lon="-105.06785">
+    <name>TP116</name>
+  </trkpt>
+  <trkpt lat="38.87281" lon="-105.06783">
+    <name>TP117</name>
+  </trkpt>
+  <trkpt lat="38.87257" lon="-105.06779">
+    <name>TP118</name>
+  </trkpt>
+  <trkpt lat="38.87209" lon="-105.06771">
+    <name>TP119</name>
+  </trkpt>
+  <trkpt lat="38.87204" lon="-105.06771">
+    <name>TP120</name>
+  </trkpt>
+  <trkpt lat="38.87192" lon="-105.06767">
+    <name>TP121</name>
+  </trkpt>
+  <trkpt lat="38.87171" lon="-105.06761">
+    <name>TP122</name>
+  </trkpt>
+  <trkpt lat="38.87158" lon="-105.06757">
+    <name>TP123</name>
+  </trkpt>
+  <trkpt lat="38.87157" lon="-105.06757">
+    <name>TP124</name>
+  </trkpt>
+  <trkpt lat="38.87137" lon="-105.06753">
+    <name>TP125</name>
+  </trkpt>
+  <trkpt lat="38.87113" lon="-105.06748">
+    <name>TP126</name>
+  </trkpt>
+  <trkpt lat="38.87103" lon="-105.06745">
+    <name>TP127</name>
+  </trkpt>
+  <trkpt lat="38.87102" lon="-105.06745">
+    <name>TP128</name>
+  </trkpt>
+  <trkpt lat="38.87091" lon="-105.06739">
+    <name>TP129</name>
+  </trkpt>
+  <trkpt lat="38.87087" lon="-105.06737">
+    <name>TP130</name>
+  </trkpt>
+  <trkpt lat="38.87072" lon="-105.06729">
+    <name>TP131</name>
+  </trkpt>
+  <trkpt lat="38.8707" lon="-105.06728">
+    <name>TP132</name>
+  </trkpt>
+  <trkpt lat="38.87064" lon="-105.06726">
+    <name>TP133</name>
+  </trkpt>
+  <trkpt lat="38.87058" lon="-105.06724">
+    <name>TP134</name>
+  </trkpt>
+  <trkpt lat="38.87053" lon="-105.06725">
+    <name>TP135</name>
+  </trkpt>
+  <trkpt lat="38.87051" lon="-105.06725">
+    <name>TP136</name>
+  </trkpt>
+  <trkpt lat="38.87043" lon="-105.06728">
+    <name>TP137</name>
+  </trkpt>
+  <trkpt lat="38.87035" lon="-105.06731">
+    <name>TP138</name>
+  </trkpt>
+  <trkpt lat="38.87023" lon="-105.06736">
+    <name>TP139</name>
+  </trkpt>
+  <trkpt lat="38.8701" lon="-105.06743">
+    <name>TP140</name>
+  </trkpt>
+  <trkpt lat="38.87005" lon="-105.06746">
+    <name>TP141</name>
+  </trkpt>
+  <trkpt lat="38.87001" lon="-105.06749">
+    <name>TP142</name>
+  </trkpt>
+  <trkpt lat="38.86995" lon="-105.06756">
+    <name>TP143</name>
+  </trkpt>
+  <trkpt lat="38.86989" lon="-105.06764">
+    <name>TP144</name>
+  </trkpt>
+  <trkpt lat="38.86989" lon="-105.06765">
+    <name>TP145</name>
+  </trkpt>
+  <trkpt lat="38.86987" lon="-105.06767">
+    <name>TP146</name>
+  </trkpt>
+  <trkpt lat="38.86984" lon="-105.06769">
+    <name>TP147</name>
+  </trkpt>
+  <trkpt lat="38.86982" lon="-105.0677">
+    <name>TP148</name>
+  </trkpt>
+  <trkpt lat="38.8698" lon="-105.0677">
+    <name>TP149</name>
+  </trkpt>
+  <trkpt lat="38.86978" lon="-105.06769">
+    <name>TP150</name>
+  </trkpt>
+  <trkpt lat="38.86976" lon="-105.06767">
+    <name>TP151</name>
+  </trkpt>
+  <trkpt lat="38.86975" lon="-105.06765">
+    <name>TP152</name>
+  </trkpt>
+  <trkpt lat="38.86974" lon="-105.06764">
+    <name>TP153</name>
+  </trkpt>
+  <trkpt lat="38.86974" lon="-105.06763">
+    <name>TP154</name>
+  </trkpt>
+  <trkpt lat="38.86973" lon="-105.0676">
+    <name>TP155</name>
+  </trkpt>
+  <trkpt lat="38.86973" lon="-105.06757">
+    <name>TP156</name>
+  </trkpt>
+  <trkpt lat="38.86973" lon="-105.06754">
+    <name>TP157</name>
+  </trkpt>
+  <trkpt lat="38.86973" lon="-105.06751">
+    <name>TP158</name>
+  </trkpt>
+  <trkpt lat="38.86974" lon="-105.06749">
+    <name>TP159</name>
+  </trkpt>
+  <trkpt lat="38.86975" lon="-105.06746">
+    <name>TP160</name>
+  </trkpt>
+  <trkpt lat="38.86976" lon="-105.06744">
+    <name>TP161</name>
+  </trkpt>
+  <trkpt lat="38.86977" lon="-105.06742">
+    <name>TP162</name>
+  </trkpt>
+  <trkpt lat="38.86985" lon="-105.06732">
+    <name>TP163</name>
+  </trkpt>
+  <trkpt lat="38.87004" lon="-105.06711">
+    <name>TP164</name>
+  </trkpt>
+  <trkpt lat="38.87017" lon="-105.06696">
+    <name>TP165</name>
+  </trkpt>
+  <trkpt lat="38.87022" lon="-105.06691">
+    <name>TP166</name>
+  </trkpt>
+  <trkpt lat="38.87038" lon="-105.06672">
+    <name>TP167</name>
+  </trkpt>
+  <trkpt lat="38.87048" lon="-105.06663">
+    <name>TP168</name>
+  </trkpt>
+  <trkpt lat="38.87064" lon="-105.06656">
+    <name>TP169</name>
+  </trkpt>
+  <trkpt lat="38.87079" lon="-105.06653">
+    <name>TP170</name>
+  </trkpt>
+  <trkpt lat="38.87093" lon="-105.0665">
+    <name>TP171</name>
+  </trkpt>
+  <trkpt lat="38.87096" lon="-105.06649">
+    <name>TP172</name>
+  </trkpt>
+  <trkpt lat="38.87098" lon="-105.06646">
+    <name>TP173</name>
+  </trkpt>
+  <trkpt lat="38.87101" lon="-105.06643">
+    <name>TP174</name>
+  </trkpt>
+  <trkpt lat="38.87102" lon="-105.0664">
+    <name>TP175</name>
+  </trkpt>
+  <trkpt lat="38.87103" lon="-105.06636">
+    <name>TP176</name>
+  </trkpt>
+  <trkpt lat="38.87104" lon="-105.06633">
+    <name>TP177</name>
+  </trkpt>
+  <trkpt lat="38.87104" lon="-105.0663">
+    <name>TP178</name>
+  </trkpt>
+  <trkpt lat="38.87104" lon="-105.06628">
+    <name>TP179</name>
+  </trkpt>
+  <trkpt lat="38.87103" lon="-105.06626">
+    <name>TP180</name>
+  </trkpt>
+  <trkpt lat="38.87103" lon="-105.06622">
+    <name>TP181</name>
+  </trkpt>
+  <trkpt lat="38.87102" lon="-105.0662">
+    <name>TP182</name>
+  </trkpt>
+  <trkpt lat="38.871" lon="-105.06617">
+    <name>TP183</name>
+  </trkpt>
+  <trkpt lat="38.87098" lon="-105.06615">
+    <name>TP184</name>
+  </trkpt>
+  <trkpt lat="38.87094" lon="-105.06613">
+    <name>TP185</name>
+  </trkpt>
+  <trkpt lat="38.87088" lon="-105.06612">
+    <name>TP186</name>
+  </trkpt>
+  <trkpt lat="38.8708" lon="-105.06612">
+    <name>TP187</name>
+  </trkpt>
+  <trkpt lat="38.87075" lon="-105.06613">
+    <name>TP188</name>
+  </trkpt>
+  <trkpt lat="38.8707" lon="-105.06614">
+    <name>TP189</name>
+  </trkpt>
+  <trkpt lat="38.87057" lon="-105.06617">
+    <name>TP190</name>
+  </trkpt>
+  <trkpt lat="38.8704" lon="-105.06622">
+    <name>TP191</name>
+  </trkpt>
+  <trkpt lat="38.87037" lon="-105.06622">
+    <name>TP192</name>
+  </trkpt>
+  <trkpt lat="38.87009" lon="-105.06635">
+    <name>TP193</name>
+  </trkpt>
+  <trkpt lat="38.87006" lon="-105.06637">
+    <name>TP194</name>
+  </trkpt>
+  <trkpt lat="38.8699" lon="-105.06647">
+    <name>TP195</name>
+  </trkpt>
+  <trkpt lat="38.86976" lon="-105.06656">
+    <name>TP196</name>
+  </trkpt>
+  <trkpt lat="38.86967" lon="-105.06661">
+    <name>TP197</name>
+  </trkpt>
+  <trkpt lat="38.86957" lon="-105.06669">
+    <name>TP198</name>
+  </trkpt>
+  <trkpt lat="38.86942" lon="-105.06685">
+    <name>TP199</name>
+  </trkpt>
+  <trkpt lat="38.86929" lon="-105.067">
+    <name>TP200</name>
+  </trkpt>
+  <trkpt lat="38.86919" lon="-105.06714">
+    <name>TP201</name>
+  </trkpt>
+  <trkpt lat="38.86918" lon="-105.06715">
+    <name>TP202</name>
+  </trkpt>
+  <trkpt lat="38.86912" lon="-105.06726">
+    <name>TP203</name>
+  </trkpt>
+  <trkpt lat="38.86908" lon="-105.06732">
+    <name>TP204</name>
+  </trkpt>
+  <trkpt lat="38.86907" lon="-105.06733">
+    <name>TP205</name>
+  </trkpt>
+  <trkpt lat="38.86905" lon="-105.06735">
+    <name>TP206</name>
+  </trkpt>
+  <trkpt lat="38.86903" lon="-105.06736">
+    <name>TP207</name>
+  </trkpt>
+  <trkpt lat="38.869" lon="-105.06738">
+    <name>TP208</name>
+  </trkpt>
+  <trkpt lat="38.86897" lon="-105.06738">
+    <name>TP209</name>
+  </trkpt>
+  <trkpt lat="38.86895" lon="-105.06737">
+    <name>TP210</name>
+  </trkpt>
+  <trkpt lat="38.86893" lon="-105.06736">
+    <name>TP211</name>
+  </trkpt>
+  <trkpt lat="38.86892" lon="-105.06733">
+    <name>TP212</name>
+  </trkpt>
+  <trkpt lat="38.8689" lon="-105.06729">
+    <name>TP213</name>
+  </trkpt>
+  <trkpt lat="38.8689" lon="-105.06725">
+    <name>TP214</name>
+  </trkpt>
+  <trkpt lat="38.86891" lon="-105.06719">
+    <name>TP215</name>
+  </trkpt>
+  <trkpt lat="38.86893" lon="-105.06712">
+    <name>TP216</name>
+  </trkpt>
+  <trkpt lat="38.86902" lon="-105.0669">
+    <name>TP217</name>
+  </trkpt>
+  <trkpt lat="38.86906" lon="-105.06679">
+    <name>TP218</name>
+  </trkpt>
+  <trkpt lat="38.86911" lon="-105.06665">
+    <name>TP219</name>
+  </trkpt>
+  <trkpt lat="38.86913" lon="-105.06654">
+    <name>TP220</name>
+  </trkpt>
+  <trkpt lat="38.86913" lon="-105.06648">
+    <name>TP221</name>
+  </trkpt>
+  <trkpt lat="38.86913" lon="-105.06646">
+    <name>TP222</name>
+  </trkpt>
+  <trkpt lat="38.86913" lon="-105.06636">
+    <name>TP223</name>
+  </trkpt>
+  <trkpt lat="38.86913" lon="-105.06628">
+    <name>TP224</name>
+  </trkpt>
+  <trkpt lat="38.86912" lon="-105.06619">
+    <name>TP225</name>
+  </trkpt>
+  <trkpt lat="38.86908" lon="-105.06607">
+    <name>TP226</name>
+  </trkpt>
+  <trkpt lat="38.86907" lon="-105.06603">
+    <name>TP227</name>
+  </trkpt>
+  <trkpt lat="38.86905" lon="-105.06599">
+    <name>TP228</name>
+  </trkpt>
+  <trkpt lat="38.86898" lon="-105.06585">
+    <name>TP229</name>
+  </trkpt>
+  <trkpt lat="38.86897" lon="-105.06583">
+    <name>TP230</name>
+  </trkpt>
+  <trkpt lat="38.8689" lon="-105.06572">
+    <name>TP231</name>
+  </trkpt>
+  <trkpt lat="38.86871" lon="-105.06543">
+    <name>TP232</name>
+  </trkpt>
+  <trkpt lat="38.86842" lon="-105.06494">
+    <name>TP233</name>
+  </trkpt>
+  <trkpt lat="38.86823" lon="-105.06461">
+    <name>TP234</name>
+  </trkpt>
+  <trkpt lat="38.8682" lon="-105.06455">
+    <name>TP235</name>
+  </trkpt>
+  <trkpt lat="38.86808" lon="-105.06438">
+    <name>TP236</name>
+  </trkpt>
+  <trkpt lat="38.86792" lon="-105.06419">
+    <name>TP237</name>
+  </trkpt>
+  <trkpt lat="38.86767" lon="-105.06393">
+    <name>TP238</name>
+  </trkpt>
+  <trkpt lat="38.86725" lon="-105.0635">
+    <name>TP239</name>
+  </trkpt>
+  <trkpt lat="38.86715" lon="-105.06339">
+    <name>TP240</name>
+  </trkpt>
+  <trkpt lat="38.86712" lon="-105.06335">
+    <name>TP241</name>
+  </trkpt>
+  <trkpt lat="38.86711" lon="-105.06335">
+    <name>TP242</name>
+  </trkpt>
+  <trkpt lat="38.86706" lon="-105.06328">
+    <name>TP243</name>
+  </trkpt>
+  <trkpt lat="38.86698" lon="-105.06318">
+    <name>TP244</name>
+  </trkpt>
+  <trkpt lat="38.86688" lon="-105.06303">
+    <name>TP245</name>
+  </trkpt>
+  <trkpt lat="38.86687" lon="-105.06302">
+    <name>TP246</name>
+  </trkpt>
+  <trkpt lat="38.86687" lon="-105.06301">
+    <name>TP247</name>
+  </trkpt>
+  <trkpt lat="38.86683" lon="-105.06297">
+    <name>TP248</name>
+  </trkpt>
+  <trkpt lat="38.86682" lon="-105.06296">
+    <name>TP249</name>
+  </trkpt>
+  <trkpt lat="38.8668" lon="-105.06295">
+    <name>TP250</name>
+  </trkpt>
+  <trkpt lat="38.86678" lon="-105.06295">
+    <name>TP251</name>
+  </trkpt>
+  <trkpt lat="38.86676" lon="-105.06295">
+    <name>TP252</name>
+  </trkpt>
+  <trkpt lat="38.86674" lon="-105.06296">
+    <name>TP253</name>
+  </trkpt>
+  <trkpt lat="38.86672" lon="-105.06297">
+    <name>TP254</name>
+  </trkpt>
+  <trkpt lat="38.86672" lon="-105.06299">
+    <name>TP255</name>
+  </trkpt>
+  <trkpt lat="38.86671" lon="-105.06301">
+    <name>TP256</name>
+  </trkpt>
+  <trkpt lat="38.86671" lon="-105.06304">
+    <name>TP257</name>
+  </trkpt>
+  <trkpt lat="38.86671" lon="-105.06308">
+    <name>TP258</name>
+  </trkpt>
+  <trkpt lat="38.86672" lon="-105.06312">
+    <name>TP259</name>
+  </trkpt>
+  <trkpt lat="38.86673" lon="-105.06317">
+    <name>TP260</name>
+  </trkpt>
+  <trkpt lat="38.86676" lon="-105.06323">
+    <name>TP261</name>
+  </trkpt>
+  <trkpt lat="38.86681" lon="-105.06333">
+    <name>TP262</name>
+  </trkpt>
+  <trkpt lat="38.86685" lon="-105.06339">
+    <name>TP263</name>
+  </trkpt>
+  <trkpt lat="38.86686" lon="-105.0634">
+    <name>TP264</name>
+  </trkpt>
+  <trkpt lat="38.86701" lon="-105.06365">
+    <name>TP265</name>
+  </trkpt>
+  <trkpt lat="38.86706" lon="-105.06376">
+    <name>TP266</name>
+  </trkpt>
+  <trkpt lat="38.86707" lon="-105.06377">
+    <name>TP267</name>
+  </trkpt>
+  <trkpt lat="38.86717" lon="-105.06397">
+    <name>TP268</name>
+  </trkpt>
+  <trkpt lat="38.86721" lon="-105.06405">
+    <name>TP269</name>
+  </trkpt>
+  <trkpt lat="38.86741" lon="-105.06446">
+    <name>TP270</name>
+  </trkpt>
+  <trkpt lat="38.86753" lon="-105.06471">
+    <name>TP271</name>
+  </trkpt>
+  <trkpt lat="38.86759" lon="-105.06491">
+    <name>TP272</name>
+  </trkpt>
+  <trkpt lat="38.86765" lon="-105.06516">
+    <name>TP273</name>
+  </trkpt>
+  <trkpt lat="38.86765" lon="-105.06519">
+    <name>TP274</name>
+  </trkpt>
+  <trkpt lat="38.86769" lon="-105.06542">
+    <name>TP275</name>
+  </trkpt>
+  <trkpt lat="38.86771" lon="-105.06553">
+    <name>TP276</name>
+  </trkpt>
+  <trkpt lat="38.86771" lon="-105.06565">
+    <name>TP277</name>
+  </trkpt>
+  <trkpt lat="38.86772" lon="-105.06587">
+    <name>TP278</name>
+  </trkpt>
+  <trkpt lat="38.86772" lon="-105.06589">
+    <name>TP279</name>
+  </trkpt>
+  <trkpt lat="38.86772" lon="-105.06619">
+    <name>TP280</name>
+  </trkpt>
+  <trkpt lat="38.86771" lon="-105.06624">
+    <name>TP281</name>
+  </trkpt>
+  <trkpt lat="38.8677" lon="-105.06629">
+    <name>TP282</name>
+  </trkpt>
+  <trkpt lat="38.86768" lon="-105.06631">
+    <name>TP283</name>
+  </trkpt>
+  <trkpt lat="38.86767" lon="-105.06632">
+    <name>TP284</name>
+  </trkpt>
+  <trkpt lat="38.86766" lon="-105.06633">
+    <name>TP285</name>
+  </trkpt>
+  <trkpt lat="38.86762" lon="-105.06634">
+    <name>TP286</name>
+  </trkpt>
+  <trkpt lat="38.86759" lon="-105.06631">
+    <name>TP287</name>
+  </trkpt>
+  <trkpt lat="38.86757" lon="-105.06626">
+    <name>TP288</name>
+  </trkpt>
+  <trkpt lat="38.86756" lon="-105.06621">
+    <name>TP289</name>
+  </trkpt>
+  <trkpt lat="38.86754" lon="-105.06598">
+    <name>TP290</name>
+  </trkpt>
+  <trkpt lat="38.86753" lon="-105.06587">
+    <name>TP291</name>
+  </trkpt>
+  <trkpt lat="38.8675" lon="-105.06575">
+    <name>TP292</name>
+  </trkpt>
+  <trkpt lat="38.86749" lon="-105.06571">
+    <name>TP293</name>
+  </trkpt>
+  <trkpt lat="38.86745" lon="-105.06557">
+    <name>TP294</name>
+  </trkpt>
+  <trkpt lat="38.86744" lon="-105.06555">
+    <name>TP295</name>
+  </trkpt>
+  <trkpt lat="38.86744" lon="-105.06554">
+    <name>TP296</name>
+  </trkpt>
+  <trkpt lat="38.86741" lon="-105.06546">
+    <name>TP297</name>
+  </trkpt>
+  <trkpt lat="38.86735" lon="-105.06534">
+    <name>TP298</name>
+  </trkpt>
+  <trkpt lat="38.86734" lon="-105.06533">
+    <name>TP299</name>
+  </trkpt>
+  <trkpt lat="38.86728" lon="-105.06523">
+    <name>TP300</name>
+  </trkpt>
+  <trkpt lat="38.86723" lon="-105.06516">
+    <name>TP301</name>
+  </trkpt>
+  <trkpt lat="38.8672" lon="-105.06511">
+    <name>TP302</name>
+  </trkpt>
+  <trkpt lat="38.86695" lon="-105.06484">
+    <name>TP303</name>
+  </trkpt>
+  <trkpt lat="38.86668" lon="-105.06457">
+    <name>TP304</name>
+  </trkpt>
+  <trkpt lat="38.86651" lon="-105.06441">
+    <name>TP305</name>
+  </trkpt>
+  <trkpt lat="38.8664" lon="-105.0643">
+    <name>TP306</name>
+  </trkpt>
+  <trkpt lat="38.86639" lon="-105.0643">
+    <name>TP307</name>
+  </trkpt>
+  <trkpt lat="38.86632" lon="-105.06423">
+    <name>TP308</name>
+  </trkpt>
+  <trkpt lat="38.8663" lon="-105.06421">
+    <name>TP309</name>
+  </trkpt>
+  <trkpt lat="38.86626" lon="-105.06419">
+    <name>TP310</name>
+  </trkpt>
+  <trkpt lat="38.86624" lon="-105.06418">
+    <name>TP311</name>
+  </trkpt>
+  <trkpt lat="38.86622" lon="-105.06418">
+    <name>TP312</name>
+  </trkpt>
+  <trkpt lat="38.8662" lon="-105.06419">
+    <name>TP313</name>
+  </trkpt>
+  <trkpt lat="38.86618" lon="-105.06421">
+    <name>TP314</name>
+  </trkpt>
+  <trkpt lat="38.86617" lon="-105.06424">
+    <name>TP315</name>
+  </trkpt>
+  <trkpt lat="38.86617" lon="-105.06427">
+    <name>TP316</name>
+  </trkpt>
+  <trkpt lat="38.86617" lon="-105.0643">
+    <name>TP317</name>
+  </trkpt>
+  <trkpt lat="38.86619" lon="-105.06433">
+    <name>TP318</name>
+  </trkpt>
+  <trkpt lat="38.86622" lon="-105.0644">
+    <name>TP319</name>
+  </trkpt>
+  <trkpt lat="38.86628" lon="-105.06448">
+    <name>TP320</name>
+  </trkpt>
+  <trkpt lat="38.86632" lon="-105.06452">
+    <name>TP321</name>
+  </trkpt>
+  <trkpt lat="38.86634" lon="-105.06455">
+    <name>TP322</name>
+  </trkpt>
+  <trkpt lat="38.86644" lon="-105.06468">
+    <name>TP323</name>
+  </trkpt>
+  <trkpt lat="38.86645" lon="-105.06468">
+    <name>TP324</name>
+  </trkpt>
+  <trkpt lat="38.86649" lon="-105.06473">
+    <name>TP325</name>
+  </trkpt>
+  <trkpt lat="38.86667" lon="-105.06511">
+    <name>TP326</name>
+  </trkpt>
+  <trkpt lat="38.86679" lon="-105.06548">
+    <name>TP327</name>
+  </trkpt>
+  <trkpt lat="38.86681" lon="-105.06555">
+    <name>TP328</name>
+  </trkpt>
+  <trkpt lat="38.86683" lon="-105.06572">
+    <name>TP329</name>
+  </trkpt>
+  <trkpt lat="38.86683" lon="-105.06586">
+    <name>TP330</name>
+  </trkpt>
+  <trkpt lat="38.8668" lon="-105.06598">
+    <name>TP331</name>
+  </trkpt>
+  <trkpt lat="38.86675" lon="-105.06611">
+    <name>TP332</name>
+  </trkpt>
+  <trkpt lat="38.86673" lon="-105.06614">
+    <name>TP333</name>
+  </trkpt>
+  <trkpt lat="38.86668" lon="-105.06621">
+    <name>TP334</name>
+  </trkpt>
+  <trkpt lat="38.86659" lon="-105.0663">
+    <name>TP335</name>
+  </trkpt>
+  <trkpt lat="38.86646" lon="-105.06642">
+    <name>TP336</name>
+  </trkpt>
+  <trkpt lat="38.86623" lon="-105.06661">
+    <name>TP337</name>
+  </trkpt>
+  <trkpt lat="38.86613" lon="-105.06674">
+    <name>TP338</name>
+  </trkpt>
+  <trkpt lat="38.86606" lon="-105.06685">
+    <name>TP339</name>
+  </trkpt>
+  <trkpt lat="38.86605" lon="-105.06687">
+    <name>TP340</name>
+  </trkpt>
+  <trkpt lat="38.86597" lon="-105.06706">
+    <name>TP341</name>
+  </trkpt>
+  <trkpt lat="38.86596" lon="-105.06708">
+    <name>TP342</name>
+  </trkpt>
+  <trkpt lat="38.86585" lon="-105.06745">
+    <name>TP343</name>
+  </trkpt>
+  <trkpt lat="38.86577" lon="-105.06776">
+    <name>TP344</name>
+  </trkpt>
+  <trkpt lat="38.86569" lon="-105.06814">
+    <name>TP345</name>
+  </trkpt>
+  <trkpt lat="38.86563" lon="-105.06838">
+    <name>TP346</name>
+  </trkpt>
+  <trkpt lat="38.86552" lon="-105.06868">
+    <name>TP347</name>
+  </trkpt>
+  <trkpt lat="38.86546" lon="-105.0688">
+    <name>TP348</name>
+  </trkpt>
+  <trkpt lat="38.8654" lon="-105.06891">
+    <name>TP349</name>
+  </trkpt>
+  <trkpt lat="38.86536" lon="-105.06899">
+    <name>TP350</name>
+  </trkpt>
+  <trkpt lat="38.86533" lon="-105.06905">
+    <name>TP351</name>
+  </trkpt>
+  <trkpt lat="38.86528" lon="-105.06919">
+    <name>TP352</name>
+  </trkpt>
+  <trkpt lat="38.86528" lon="-105.0692">
+    <name>TP353</name>
+  </trkpt>
+  <trkpt lat="38.86525" lon="-105.06929">
+    <name>TP354</name>
+  </trkpt>
+  <trkpt lat="38.86523" lon="-105.06932">
+    <name>TP355</name>
+  </trkpt>
+  <trkpt lat="38.86522" lon="-105.06934">
+    <name>TP356</name>
+  </trkpt>
+  <trkpt lat="38.86519" lon="-105.06937">
+    <name>TP357</name>
+  </trkpt>
+  <trkpt lat="38.86517" lon="-105.06937">
+    <name>TP358</name>
+  </trkpt>
+  <trkpt lat="38.86515" lon="-105.06937">
+    <name>TP359</name>
+  </trkpt>
+  <trkpt lat="38.86513" lon="-105.06936">
+    <name>TP360</name>
+  </trkpt>
+  <trkpt lat="38.86512" lon="-105.06936">
+    <name>TP361</name>
+  </trkpt>
+  <trkpt lat="38.86509" lon="-105.06933">
+    <name>TP362</name>
+  </trkpt>
+  <trkpt lat="38.86507" lon="-105.06929">
+    <name>TP363</name>
+  </trkpt>
+  <trkpt lat="38.86506" lon="-105.06924">
+    <name>TP364</name>
+  </trkpt>
+  <trkpt lat="38.86506" lon="-105.06919">
+    <name>TP365</name>
+  </trkpt>
+  <trkpt lat="38.86506" lon="-105.06917">
+    <name>TP366</name>
+  </trkpt>
+  <trkpt lat="38.86507" lon="-105.06908">
+    <name>TP367</name>
+  </trkpt>
+  <trkpt lat="38.86514" lon="-105.06878">
+    <name>TP368</name>
+  </trkpt>
+  <trkpt lat="38.86516" lon="-105.06872">
+    <name>TP369</name>
+  </trkpt>
+  <trkpt lat="38.86516" lon="-105.06871">
+    <name>TP370</name>
+  </trkpt>
+  <trkpt lat="38.86519" lon="-105.06856">
+    <name>TP371</name>
+  </trkpt>
+  <trkpt lat="38.86522" lon="-105.06842">
+    <name>TP372</name>
+  </trkpt>
+  <trkpt lat="38.86523" lon="-105.06833">
+    <name>TP373</name>
+  </trkpt>
+  <trkpt lat="38.86524" lon="-105.068">
+    <name>TP374</name>
+  </trkpt>
+  <trkpt lat="38.86526" lon="-105.06787">
+    <name>TP375</name>
+  </trkpt>
+  <trkpt lat="38.86527" lon="-105.06782">
+    <name>TP376</name>
+  </trkpt>
+  <trkpt lat="38.86529" lon="-105.06771">
+    <name>TP377</name>
+  </trkpt>
+  <trkpt lat="38.8653" lon="-105.06765">
+    <name>TP378</name>
+  </trkpt>
+  <trkpt lat="38.8653" lon="-105.06762">
+    <name>TP379</name>
+  </trkpt>
+  <trkpt lat="38.86531" lon="-105.06759">
+    <name>TP380</name>
+  </trkpt>
+  <trkpt lat="38.86531" lon="-105.06757">
+    <name>TP381</name>
+  </trkpt>
+  <trkpt lat="38.8653" lon="-105.06753">
+    <name>TP382</name>
+  </trkpt>
+  <trkpt lat="38.86528" lon="-105.06747">
+    <name>TP383</name>
+  </trkpt>
+  <trkpt lat="38.86526" lon="-105.06744">
+    <name>TP384</name>
+  </trkpt>
+  <trkpt lat="38.86525" lon="-105.06743">
+    <name>TP385</name>
+  </trkpt>
+  <trkpt lat="38.86523" lon="-105.06742">
+    <name>TP386</name>
+  </trkpt>
+  <trkpt lat="38.8652" lon="-105.06741">
+    <name>TP387</name>
+  </trkpt>
+  <trkpt lat="38.86518" lon="-105.06742">
+    <name>TP388</name>
+  </trkpt>
+  <trkpt lat="38.86514" lon="-105.06743">
+    <name>TP389</name>
+  </trkpt>
+  <trkpt lat="38.86512" lon="-105.06745">
+    <name>TP390</name>
+  </trkpt>
+  <trkpt lat="38.86505" lon="-105.06759">
+    <name>TP391</name>
+  </trkpt>
+  <trkpt lat="38.865" lon="-105.06768">
+    <name>TP392</name>
+  </trkpt>
+  <trkpt lat="38.86497" lon="-105.06772">
+    <name>TP393</name>
+  </trkpt>
+  <trkpt lat="38.8649" lon="-105.06785">
+    <name>TP394</name>
+  </trkpt>
+  <trkpt lat="38.86489" lon="-105.06786">
+    <name>TP395</name>
+  </trkpt>
+  <trkpt lat="38.86479" lon="-105.06799">
+    <name>TP396</name>
+  </trkpt>
+  <trkpt lat="38.86476" lon="-105.06802">
+    <name>TP397</name>
+  </trkpt>
+  <trkpt lat="38.86471" lon="-105.06806">
+    <name>TP398</name>
+  </trkpt>
+  <trkpt lat="38.8646" lon="-105.06813">
+    <name>TP399</name>
+  </trkpt>
+  <trkpt lat="38.86448" lon="-105.06817">
+    <name>TP400</name>
+  </trkpt>
+  <trkpt lat="38.86442" lon="-105.06818">
+    <name>TP401</name>
+  </trkpt>
+  <trkpt lat="38.86438" lon="-105.06818">
+    <name>TP402</name>
+  </trkpt>
+  <trkpt lat="38.86435" lon="-105.06818">
+    <name>TP403</name>
+  </trkpt>
+  <trkpt lat="38.86425" lon="-105.06816">
+    <name>TP404</name>
+  </trkpt>
+  <trkpt lat="38.86415" lon="-105.06815">
+    <name>TP405</name>
+  </trkpt>
+  <trkpt lat="38.86406" lon="-105.06811">
+    <name>TP406</name>
+  </trkpt>
+  <trkpt lat="38.86372" lon="-105.06798">
+    <name>TP407</name>
+  </trkpt>
+  <trkpt lat="38.86354" lon="-105.06791">
+    <name>TP408</name>
+  </trkpt>
+  <trkpt lat="38.86337" lon="-105.06784">
+    <name>TP409</name>
+  </trkpt>
+  <trkpt lat="38.86316" lon="-105.06776">
+    <name>TP410</name>
+  </trkpt>
+  <trkpt lat="38.86299" lon="-105.06769">
+    <name>TP411</name>
+  </trkpt>
+  <trkpt lat="38.86281" lon="-105.06762">
+    <name>TP412</name>
+  </trkpt>
+  <trkpt lat="38.86264" lon="-105.06755">
+    <name>TP413</name>
+  </trkpt>
+  <trkpt lat="38.86237" lon="-105.06745">
+    <name>TP414</name>
+  </trkpt>
+  <trkpt lat="38.86206" lon="-105.06742">
+    <name>TP415</name>
+  </trkpt>
+  <trkpt lat="38.86201" lon="-105.06744">
+    <name>TP416</name>
+  </trkpt>
+  <trkpt lat="38.86194" lon="-105.06745">
+    <name>TP417</name>
+  </trkpt>
+  <trkpt lat="38.8619383" lon="-105.0674542">
+    <name>TP418</name>
+  </trkpt>
+  <trkpt lat="38.8619383" lon="-105.0674542">
+    <name>TP419</name>
+  </trkpt>
+  <trkpt lat="38.8619383" lon="-105.0674542">
+    <name>TP420</name>
+  </trkpt>
+  </trkseg>
+</trk>
+</gpx>
